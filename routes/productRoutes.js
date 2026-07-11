@@ -1,0 +1,13 @@
+const express = require('express');
+
+const router = express.Router();
+const productController = require('../controllers/productController');
+
+router.post('/product', productController.createProduct);
+router.get('/product', productController.getProduct);
+router.get('/product/:id', productController.getProductbyId);
+router.put('/product/:id', productController.updateProduct);
+router.delete('/product/:id', productController.deleteProduct);
+
+
+module.exports = router;
